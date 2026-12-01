@@ -1,23 +1,5 @@
-# Hi there 👋
+M.S. student in Computer Science and Information Engineering at National Central University (AIKSLab), graduating in June 2027.
 
-## 📊 GitHub 數據統計
-<!-- metrics 基礎資料 -->
-<div align="center">
-  <img src="github-metrics.svg" alt="Metrics" width="70%">
-</div>
+I work on LLM evaluation and test automation, RAG evaluation, and Traditional Chinese text rendering in open-source text-to-image models.
 
-
-<!--
-**yenchangchen131/yenchangchen131** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+R&D intern at Trend Micro in summer 2026. Currently building a stereo-vision ball-catching robot on ESP32-S3.
